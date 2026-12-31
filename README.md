@@ -16,27 +16,17 @@
 
 Sérieux, motivé et persévérant, j’aime apprendre de nouvelles technologies et développer mes compétences en programmation. Je souhaite continuer à progresser et contribuer au travail d’une équipe.
 
-## 🚀 Projets
-
-<table>
-<tr>
-<td width="33%" valign="top">
-<h3 align="center"><a href="https://github.com/MEHDIKHANFRI/-PLANIT-AI">🧠 PLANIT AI</a></h3>
-<p>Planification de projets assistée par IA : du brief au plan de développement, avec tableau Kanban.</p>
-<p><code>HTML</code> <code>CSS</code> <code>JavaScript</code></p>
-</td>
-<td width="33%" valign="top">
-<h3 align="center"><a href="https://github.com/MEHDIKHANFRI/FloraDesk">🌿 FloraDesk</a></h3>
-<p>Gestion de pépinière : inventaire, alerte de stock faible, tableau de bord et météo agricole.</p>
-<p><code>Tailwind CSS</code> <code>JavaScript</code> <code>API</code></p>
-</td>
-<td width="33%" valign="top">
-<h3 align="center"><a href="https://github.com/MEHDIKHANFRI/SMART-Wallet-">💳 Smart Wallet</a></h3>
-<p>Gestion de finances personnelles : conception et environnement Docker. <b>En cours.</b></p>
-<p><code>PHP</code> <code>MySQL</code> <code>Docker</code></p>
-</td>
-</tr>
-</table>
+```js
+const mehdi = {
+  role: "Développeur Full Stack",
+  ville: "Safi, Maroc 🇲🇦",
+  formation: ["YouCode-UM6P", "Institut Louis XVI"],
+  frontEnd: ["HTML5", "CSS3", "Tailwind CSS", "JavaScript"],
+  backEnd: ["PHP", "Java", "C", "MySQL"],
+  outils: ["Docker", "Git", "GitHub", "Vercel", "Jira"],
+  football: "Olympique Club de Safi · Ittifaq Sportif Marrakech",
+};
+```
 
 ## 💻 Compétences techniques
 
@@ -46,7 +36,35 @@ Sérieux, motivé et persévérant, j’aime apprendre de nouvelles technologies
 |:---:|:---:|:---:|
 | <img src="https://skillicons.dev/icons?i=html,css,tailwind,js&perline=4" alt="HTML, CSS, Tailwind CSS, JavaScript" /> | <img src="https://skillicons.dev/icons?i=php,java,c,mysql&perline=4" alt="PHP, Java, C, MySQL" /> | <img src="https://skillicons.dev/icons?i=docker,git,github,vscode,vercel&perline=5" alt="Docker, Git, GitHub, VS Code, Vercel" /> |
 
-Jira · NetBeans · SQL Server Management Studio
+NetBeans · SQL Server Management Studio
+
+<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
+<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css&logoColor=white" alt="CSS3" />
+<img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
+<img src="https://img.shields.io/badge/JavaScript-B8860B?style=for-the-badge&logo=javascript&logoColor=white" alt="JavaScript" />
+<img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP" />
+<img src="https://img.shields.io/badge/Java-E76F00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
+<img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" alt="C" />
+<img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
+<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
+<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+<img src="https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white" alt="Jira" />
+<img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel" />
+
+</div>
+
+## 📊 Activité GitHub
+
+<div align="center">
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=MEHDIKHANFRI&theme=tokyonight" width="100%" alt="Résumé du profil GitHub" />
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=MEHDIKHANFRI&theme=tokyonight" width="48%" alt="Dépôts par langage" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=MEHDIKHANFRI&theme=tokyonight" width="48%" alt="Commits par langage" />
+
+<img src="https://streak-stats.demolab.com?user=MEHDIKHANFRI&theme=tokyonight&hide_border=true&locale=fr" width="70%" alt="Série de contributions" />
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=MEHDIKHANFRI&theme=tokyo-night&hide_border=true&area=true&custom_title=Mes%20contributions" width="100%" alt="Graphique des contributions" />
 
 </div>
 
@@ -57,6 +75,8 @@ Jira · NetBeans · SQL Server Management Studio
 | **2026 – 2028** | 🎓 Formation en développement web, YouCode-UM6P, Safi |
 | **2025 – 2027** | 🎓 Développement informatique (diplôme en cours), Institut Louis XVI |
 | **Juin 2025** | 💼 Stage au département IT d’OCP Safi : mini-projet et rapport de stage |
+| **2024 – 2025** | ⚽ Football sous contrat, Ittifaq Sportif Marrakech |
+| **2020 – 2024** | ⚽ Football sous contrat, Olympique Club de Safi |
 | **2020** | 📜 Baccalauréat en sciences physiques, Lycée Hassan II |
 
 ## ✨ Qualités et langues
@@ -66,6 +86,8 @@ Jira · NetBeans · SQL Server Management Studio
 🤝 Travail en équipe · 🎯 Discipline et persévérance · 🔄 Adaptabilité · 💪 Gestion du stress
 
 🇲🇦 Arabe (langue maternelle) · 🇫🇷 Français (professionnel) · 🇬🇧 Anglais (professionnel)
+
+<img src="https://komarev.com/ghpvc/?username=MEHDIKHANFRI&label=Visites%20du%20profil&color=2563EB&style=for-the-badge" alt="Nombre de visites" />
 
 **Merci de visiter mon profil !**
 
