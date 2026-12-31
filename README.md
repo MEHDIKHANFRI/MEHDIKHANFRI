@@ -59,9 +59,6 @@ NetBeans · SQL Server Management Studio
 
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=MEHDIKHANFRI&theme=tokyonight" width="100%" alt="Résumé du profil GitHub" />
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=MEHDIKHANFRI&theme=tokyonight" width="48%" alt="Dépôts par langage" />
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=MEHDIKHANFRI&theme=tokyonight" width="48%" alt="Commits par langage" />
-
 <img src="https://streak-stats.demolab.com?user=MEHDIKHANFRI&theme=tokyonight&hide_border=true&locale=fr" width="70%" alt="Série de contributions" />
 
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=MEHDIKHANFRI&theme=tokyo-night&hide_border=true&area=true&custom_title=Mes%20contributions" width="100%" alt="Graphique des contributions" />
