@@ -1,21 +1,163 @@
+ 
 <div align="center">
 
-<h1>Mehdi KHANFRI</h1>
+<h1>Mehdi Khanfri</h1>
 
-<h3>Développeur Full Stack | Étudiant en développement web</h3>
+<h3>Full Stack Web Developer</h3>
 
 <p>
-Je conçois des applications web utiles et je progresse chaque jour en développant des projets concrets.
+Building modern web applications with clean code and scalable solutions.
 </p>
 
-<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=500&size=22&duration=3500&pause=1200&color=3B82F6&center=true&vCenter=true&width=750&lines=Développeur+Full+Stack;HTML+%7C+CSS+%7C+JavaScript;PHP+%7C+MySQL+%7C+Docker;Toujours+en+apprentissage" alt="Texte animé présentant mes compétences" />
+<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=500&size=24&duration=3500&pause=1200&color=3B82F6&center=true&vCenter=true&width=700&lines=Full+Stack+Web+Developer;React+%7C+Laravel+%7C+PHP;Always+Learning+New+Technologies;Open+To+Internship+Opportunities" />
+
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&pause=1000&color=3B82F6&center=true&vCenter=true&width=700&lines=React+Developer;Laravel+Developer;PHP+%7C+MySQL+%7C+MongoDB;Building+Modern+Web+Applications;Always+Learning+New+Technologies" />
+
+<br>
+
+<img src="https://img.shields.io/badge/React-61DAFB?logo=react&logoColor=black"/>
+<img src="https://img.shields.io/badge/Laravel-FF2D20?logo=laravel&logoColor=white"/>
+<img src="https://img.shields.io/badge/PHP-777BB4?logo=php&logoColor=white"/>
+<img src="https://img.shields.io/badge/MySQL-4479A1?logo=mysql&logoColor=white"/>
+<img src="https://img.shields.io/badge/MongoDB-47A248?logo=mongodb&logoColor=white"/>
+
+</div>
+
+---
+
+<div align="center">
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=110&color=0:0D1117,50:161B22,100:1F6FEB&text=About%20Me&fontColor=F0F6FC&fontSize=34&fontAlign=50&fontAlignY=38"/>
+
+</div>
+
+<hr>
+
+---
+
+<div align="center">
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=110&color=0:161B22,50:1F6FEB,100:58A6FF&text=Tech%20Stack&fontColor=F0F6FC&fontSize=34"/>
+
+</div>
+
+<hr>
+
+<div align="center">
+
+### Frontend
+
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,vite,tailwind"/>
 
 <br><br>
 
-<a href="mailto:mehdikhanfri53@gmail.com">
-  <img src="https://img.shields.io/badge/Email-Me%20contacter-2563EB?style=for-the-badge&logo=gmail&logoColor=white" alt="Me contacter par email" />
+### Backend
+
+<img src="https://skillicons.dev/icons?i=php,laravel,nodejs,python"/>
+
+<br><br>
+
+### Database
+
+<img src="https://skillicons.dev/icons?i=mysql,mongodb"/>
+
+<br><br>
+
+### Tools
+
+<img src="https://skillicons.dev/icons?i=git,github,gitlab,vscode,postman,figma"/>
+
+</div>
+
+---
+
+<div align="center">
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=110&color=0:0D1117,50:0EA5E9,100:38BDF8&text=Featured%20Project&fontColor=F0F6FC&fontSize=34"/>
+
+</div>
+
+<hr>
+
+<div align="center">
+
+## Morocco Tourism Platform
+
+> *Modern tourism platform designed to help visitors discover Morocco through a seamless digital experience.*
+
+<br>
+
+<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=500&size=20&duration=3500&pause=1200&color=3B82F6&center=true&vCenter=true&width=650&lines=Explore+Cities;Find+Hotels+%26+Restaurants;Plan+Your+Journey;Learn+Darija+with+Apprendre+Hub;Responsive+User+Experience"/>
+
+<br>
+
+<table align="center">
+
+<tr>
+<th width="350">Module</th>
+<th>Status</th>
+</tr>
+
+<tr><td>Explore Moroccan Cities</td><td>🟢</td></tr>
+<tr><td>Hotels & Accommodation</td><td>🟢</td></tr>
+<tr><td>Restaurants & Local Cuisine</td><td>🟢</td></tr>
+<tr><td>Travel Planning</td><td>🟢</td></tr>
+<tr><td>Apprendre Hub</td><td>🟢</td></tr>
+<tr><td>Responsive Design</td><td>🟢</td></tr>
+
+</table>
+
+<br>
+
+<img src="https://img.shields.io/badge/Status-In%20Development-2563EB?style=for-the-badge"/>
+
+</div>
+
+---
+
+<div align="center">
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=110&color=0:0D1117,50:0EA5E9,100:38BDF8&text=GitHub%20Analytics&fontColor=F0F6FC&fontSize=34"/>
+
+</div>
+
+<hr>
+
+<div align="center">
+
+<br>
+
+<img width="70%" src="https://streak-stats.demolab.com?user=Yassin-Oubrik&theme=tokyonight&hide_border=true"/>
+
+<br><br>
+
+<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Yassin-Oubrik&theme=tokyo-night&hide_border=true"/>
+
+</div>
+
+---
+
+<div align="center">
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=110&color=0:111827,50:2563EB,100:3B82F6&text=Coding%20Profiles&fontColor=FFFFFF&fontSize=34"/>
+
+</div>
+
+<hr>
+
+<div align="center">
+
+<a href="https://leetcode.com/u/yassine_oubrik/" target="_blank">
+<img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=white"/>
 </a>
-<img src="https://img.shields.io/badge/Safi-Maroc-161B22?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Safi, Maroc" />
+
+<a href="https://www.hackerrank.com/profile/yassinoubrik21" target="_blank">
+<img src="https://img.shields.io/badge/HackerRank-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white"/>
+</a>
+
+<a href="https://www.codewars.com/users/yassine%20oubrik" target="_blank">
+<img src="https://img.shields.io/badge/Codewars-B1361E?style=for-the-badge&logo=codewars&logoColor=white"/>
+</a>
 
 </div>
 
@@ -23,41 +165,21 @@ Je conçois des applications web utiles et je progresse chaque jour en développ
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=110&color=0:0D1117,50:161B22,100:2563EB&text=À%20propos&fontColor=F0F6FC&fontSize=34" alt="Bannière À propos" />
+<h3>2026 Roadmap</h3>
 
-</div>
+<table>
 
-<p align="center">
-Étudiant en développement web chez <b>YouCode-UM6P à Safi</b> (2026–2028), je développe des applications web et j’apprends en réalisant des projets concrets. J’ai également effectué un stage d’un mois au département IT d’<b>OCP Safi</b>.
-</p>
+<tr><td>✅</td><td align="left">Build Morocco Tourism Platform</td></tr>
+<tr><td>⬜</td><td align="left">Publish Apprendre Hub</td></tr>
+<tr><td>⬜</td><td align="left">Publish Stock Management System</td></tr>
+<tr><td>⬜</td><td align="left">Build Portfolio Website</td></tr>
+<tr><td>⬜</td><td align="left">Solve 300+ LeetCode Problems</td></tr>
+<tr><td>⬜</td><td align="left">Earn HackerRank SQL Certificate</td></tr>
+<tr><td>⬜</td><td align="left">Earn HackerRank JavaScript Certificate</td></tr>
+<tr><td>⬜</td><td align="left">Contribute to Open Source</td></tr>
+<tr><td>⬜</td><td align="left">Land a Full Stack Internship</td></tr>
 
----
-
-<div align="center">
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=110&color=0:0D1117,50:1F6FEB,100:58A6FF&text=Tech%20Stack&fontColor=F0F6FC&fontSize=34" alt="Bannière Tech Stack" />
-
-<br><br>
-
-### Front-end
-
-<img src="https://skillicons.dev/icons?i=html,css,tailwind,js" alt="HTML, CSS, Tailwind CSS et JavaScript" />
-
-<br><br>
-
-### Back-end & programmation
-
-<img src="https://skillicons.dev/icons?i=php,java,c" alt="PHP, Java et C" />
-
-<br><br>
-
-### Bases de données & outils
-
-<img src="https://skillicons.dev/icons?i=mysql,docker,git,github,vscode" alt="MySQL, Docker, Git, GitHub et Visual Studio Code" />
-
-<p>
-Vercel · Jira · NetBeans · SQL Server Management Studio
-</p>
+</table>
 
 </div>
 
@@ -65,71 +187,46 @@ Vercel · Jira · NetBeans · SQL Server Management Studio
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=110&color=0:0D1117,50:0EA5E9,100:38BDF8&text=Mes%20projets&fontColor=F0F6FC&fontSize=34" alt="Bannière Mes projets" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=110&color=0:052E16,50:15803D,100:22C55E&text=Connect&fontColor=FFFFFF&fontSize=34"/>
 
 </div>
 
-## 🤖 PLANIT AI
+<hr>
 
-> Application web de planification de projets assistée par intelligence artificielle.
+<div align="center">
 
-Transforme un brief en plan de développement grâce à une API d’IA. Les tâches peuvent être suivies dans un tableau Kanban et les données sont sauvegardées localement.
+<a href="mailto:yassinoubrik21@gmail.com">
+<img src="https://skillicons.dev/icons?i=gmail"/>
+</a>
 
-**Technologies :** HTML, CSS, JavaScript, Fetch API, JSON, stockage navigateur.
+<a href="https://github.com/Yassin-Oubrik">
+<img src="https://skillicons.dev/icons?i=github"/>
+</a>
 
----
+<a href="https://www.linkedin.com/in/yassine-oubrik-8b2a7b3b3">
+<img src="https://skillicons.dev/icons?i=linkedin"/>
+</a>
 
-## 🌱 FloraDesk
+<a href="https://instagram.com/yassine_oubrik">
+<img src="https://skillicons.dev/icons?i=instagram"/>
+</a>
 
-> Application de gestion de pépinière et de météo agricole.
-
-Permet de gérer l’inventaire, rechercher et filtrer les éléments, recevoir des alertes de stock faible et consulter la météo d’une ville grâce à l’API Open-Meteo.
-
-**Technologies :** HTML, Tailwind CSS, JavaScript (modules ES), Fetch API, JSON, LocalStorage.
-
----
-
-## 💳 Smart Wallet — En cours
-
-> Conception d’une application de gestion des finances personnelles.
-
-Projet de suivi des revenus, dépenses et catégories. Le travail comprend les cas d’utilisation, le modèle de données (ERD), l’environnement Docker et la connexion à la base de données.
-
-**Technologies :** PHP 8.4, Apache, MySQL 8.4, Docker Compose.
+</div>
 
 ---
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=110&color=0:0D1117,50:2563EB,100:38BDF8&text=Formation%20%26%20expérience&fontColor=F0F6FC&fontSize=30" alt="Bannière Formation et expérience" />
+### 💬 Quote
+
+> **"Code • Learn • Build • Repeat."**
+
+⭐ Thanks for visiting my profile!
 
 </div>
 
-| Période | Formation / expérience |
-|:--|:--|
-| **2026–2028** | Formation en développement web — YouCode-UM6P, Safi |
-| **2025–2027** | Développement informatique, diplôme en cours — Institut Louis XVI |
-| **Juin 2025** | Stage d’un mois au département IT — OCP, Safi |
-| **2020** | Baccalauréat en sciences physiques — Lycée Hassan II |
-
----
-
 <div align="center">
 
-### Langues
-
-🇲🇦 Arabe : langue maternelle  
-🇫🇷 Français : professionnel  
-🇬🇧 Anglais : professionnel
-
-<br>
-
-### Qualités
-
-Travail en équipe · Discipline et persévérance · Adaptabilité · Gestion du stress
-
-<br>
-
-**Merci de votre visite 👋**
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&section=footer&height=120&color=0:0D1117,50:1F6FEB,100:58A6FF"/>
 
 </div>
